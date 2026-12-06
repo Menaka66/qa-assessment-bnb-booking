@@ -1,7 +1,7 @@
 # QA Assessment – Shady Meadows B&B (automationintesting.online) and Restful-booker API
 
 **Scope:** product brief, exploratory testing of the public site, 35 test cases, API collection for Restful-booker, SQL data verification, bug reports, test strategy.
-**Environment:** public hosted site https://automationintesting.online and https://restful-booker.herokuapp.com. Browser, OS, device and date/time: *(add yours)*
+**Environment:** public hosted site https://automationintesting.online and https://restful-booker.herokuapp.com. Browser, OS, device and date/time: 6/12/2026
 
 | # | Deliverable | Path |
 |---|---|---|
