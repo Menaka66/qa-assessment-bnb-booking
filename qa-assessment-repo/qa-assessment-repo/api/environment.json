@@ -1,0 +1,25 @@
+{
+  "id": "d1bdbb2b-a870-44a3-8dce-9713a9d7ac83",
+  "name": "restful-booker env",
+  "values": [
+    {
+      "key": "username",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "password",
+      "value": "",
+      "type": "secret",
+      "enabled": true
+    },
+    {
+      "key": "basicB64",
+      "value": "",
+      "type": "secret",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
